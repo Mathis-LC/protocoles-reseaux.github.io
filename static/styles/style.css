@@ -30,7 +30,8 @@ td {
   padding-bottom: 33px;
 }
 
-abbr{
+abbr {
+  color: var(--bulma-warning);
   cursor: help;
   text-decoration: none;
 }
