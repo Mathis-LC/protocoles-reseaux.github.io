@@ -42,114 +42,118 @@
             </nav>
         </header>
 
-        <main class="section site-content mt-5">
+        <main class="section site-content mt-6">
 
             <section class="section">
 
                 <div class="container ethernet-container">
 
-                    <table class="table is-bordered is-fullwidth ethernet-table">
+                    <div class="table-container">
 
-                        <caption>Trame Ethernet</caption>
+                        <table class="table is-bordered is-fullwidth ethernet-table">
 
-                        <colgroup>
-                            <col span="48">
-                        </colgroup>
+                            <caption class="mb-3">Trame Ethernet</caption>
 
-                            <tbody>
+                            <colgroup>
+                                <col span="48">
+                            </colgroup>
 
-                                <tr>
-                                    <th>0</th>
-                                    <th>1</th>
-                                    <th>2</th>
-                                    <th>3</th>
-                                    <th>4</th>
-                                    <th>5</th>
-                                    <th>6</th>
-                                    <th>7</th>
-                                    <th>8</th>
-                                    <th>9</th>
-                                    <th>10</th>
-                                    <th>11</th>
-                                    <th>12</th>
-                                    <th>13</th>
-                                    <th>14</th>
-                                    <th>15</th>
-                                    <th>16</th>
-                                    <th>17</th>
-                                    <th>18</th>
-                                    <th>19</th>
-                                    <th>20</th>
-                                    <th>21</th>
-                                    <th>22</th>
-                                    <th>23</th>
-                                    <th>24</th>
-                                    <th>25</th>
-                                    <th>26</th>
-                                    <th>27</th>
-                                    <th>28</th>
-                                    <th>29</th>
-                                    <th>30</th>
-                                    <th>31</th>
-                                    <th>32</th>
-                                    <th>33</th>
-                                    <th>34</th>
-                                    <th>35</th>
-                                    <th>36</th>
-                                    <th>37</th>
-                                    <th>38</th>
-                                    <th>39</th>
-                                    <th>40</th>
-                                    <th>41</th>
-                                    <th>42</th>
-                                    <th>43</th>
-                                    <th>44</th>
-                                    <th>45</th>
-                                    <th>46</th>
-                                    <th>47</th>
-                                </tr>
+                                <tbody>
 
-                                <tr>
-                                    <td colspan="48">
-                                        Adresse MAC destination
-                                    </td>
-                                </tr>
+                                    <tr>
+                                        <th>0</th>
+                                        <th>1</th>
+                                        <th>2</th>
+                                        <th>3</th>
+                                        <th>4</th>
+                                        <th>5</th>
+                                        <th>6</th>
+                                        <th>7</th>
+                                        <th>8</th>
+                                        <th>9</th>
+                                        <th>10</th>
+                                        <th>11</th>
+                                        <th>12</th>
+                                        <th>13</th>
+                                        <th>14</th>
+                                        <th>15</th>
+                                        <th>16</th>
+                                        <th>17</th>
+                                        <th>18</th>
+                                        <th>19</th>
+                                        <th>20</th>
+                                        <th>21</th>
+                                        <th>22</th>
+                                        <th>23</th>
+                                        <th>24</th>
+                                        <th>25</th>
+                                        <th>26</th>
+                                        <th>27</th>
+                                        <th>28</th>
+                                        <th>29</th>
+                                        <th>30</th>
+                                        <th>31</th>
+                                        <th>32</th>
+                                        <th>33</th>
+                                        <th>34</th>
+                                        <th>35</th>
+                                        <th>36</th>
+                                        <th>37</th>
+                                        <th>38</th>
+                                        <th>39</th>
+                                        <th>40</th>
+                                        <th>41</th>
+                                        <th>42</th>
+                                        <th>43</th>
+                                        <th>44</th>
+                                        <th>45</th>
+                                        <th>46</th>
+                                        <th>47</th>
+                                    </tr>
 
-                                <tr>
-                                    <td colspan="48">
-                                        Adresse MAC source
-                                    </td>
-                                </tr>
+                                    <tr>
+                                        <td colspan="48">
+                                            Adresse MAC destination
+                                        </td>
+                                    </tr>
 
-                                <tr>
-                                    <td colspan="32">
-                                        Tag 802.1Q - optionnel
-                                    </td>
+                                    <tr>
+                                        <td colspan="48">
+                                            Adresse MAC source
+                                        </td>
+                                    </tr>
 
-                                    <td colspan="16">
-                                        EtherType / Longueur
-                                    </td>
-                                </tr>
+                                    <tr>
+                                        <td colspan="32">
+                                            Tag 802.1Q - optionnel
+                                        </td>
 
-                                <tr>
-                                    <td colspan="48">
-                                        Charge utile - 46 à 1 500 octets
-                                    </td>
-                                </tr>
+                                        <td colspan="16">
+                                            EtherType / Longueur
+                                        </td>
+                                    </tr>
 
-                                <tr>
-                                    <td colspan="32">
-                                        Séquence de vérification de trame (<abbr title="Frame check sequence">FCS</abbr>)
-                                    </td>
+                                    <tr>
+                                        <td colspan="48">
+                                            Charge utile - 46 à 1 500 octets
+                                        </td>
+                                    </tr>
 
-                                    <td colspan="16">
-                                        Fin de trame
-                                    </td>
-                                </tr>
+                                    <tr>
+                                        <td colspan="32">
+                                            Séquence de vérification de trame (<abbr title="Frame check sequence">FCS</abbr>)
+                                        </td>
 
-                            </tbody>
+                                        <td colspan="16">
+                                            Fin de trame
+                                        </td>
+                                    </tr>
 
-                    </table>
+                                </tbody>
+
+                        </table>
+
+                    </div>
 
                 </div>
 
@@ -157,4 +161,4 @@
 
         </main>
     </body>
-</html>  
+</html>
